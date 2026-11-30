@@ -9,7 +9,7 @@ CODENAME="mido"
 export CODENAME
 ID="-1002287610863"
 export ID
-TOKEN="7596553794:AAGoeg4VypmUfBqfUML5VWt5mjivN5-3ah8"
+TOKEN="8691384652:AAHbKtOpbMp-Kc9JvKyil4aPsMfo5hdA-F8"
 export TOKEN
 
 tgs() {
