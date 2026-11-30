@@ -7,7 +7,7 @@ DEVICE="Redmi Note 4"
 export DEVICE
 CODENAME="mido"
 export CODENAME
-ID="-1002287610863"
+ID="-5173179904"
 export ID
 TOKEN="8691384652:AAHbKtOpbMp-Kc9JvKyil4aPsMfo5hdA-F8"
 export TOKEN
